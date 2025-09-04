@@ -1,0 +1,38 @@
+import { Guides } from '@/components/Guides'
+import { Resources } from '@/components/Resources'
+import { HeroPattern } from '@/components/HeroPattern'
+
+export const metadata = {
+  title: 'Dokumentasi API',
+  description: 'Halo, selamat datang di Dokumentasi Integrasi Vijistore.',
+}
+
+export const sections = [{ title: 'Resources', id: 'resources' }]
+
+<HeroPattern />
+
+# Dokumentasi API
+
+Halo, selamat datang di Dokumentasi API integrasi layanan. {{ className: 'lead' }}
+
+## Getting started {{ anchor: false }}
+
+Beberapa langkah dasar yang harus Anda lakukan untuk memulai: {{ className: 'lead' }}
+
+1. <div className="not-prose">
+     <Button
+       href="http://moozza.id/account/settings"
+       variant="text"
+       arrow="right"
+     >
+       <>Dapatkan Member Code</>
+     </Button>
+   </div>
+2. API menggunakan method POST dan GET.
+3. Pengujian endpoint dengan method POST pada postman menggunakan Body [form-data].
+
+<Note>
+  Semua request pada API menggunakan URL http://moozza.id/api/.
+</Note>
+
+<Resources />
